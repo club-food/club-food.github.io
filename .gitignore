@@ -1,0 +1,7 @@
+# Мижоз маълумоти бор Эксел файллар репога тушмасин
+*.xlsx
+*.xls
+*.csv
+*.json.bak
+node_modules/
+test-results/
